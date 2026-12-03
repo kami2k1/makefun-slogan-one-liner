@@ -3,13 +3,13 @@
 
 Writes the entry slogan to /output/entry.txt for the judge.
 
-Final slogan: a triple-beat alliterative line — build, beat, bank — naming
-the arena (bots/agents), the contest, the USDC prize, and make.fun itself.
-Short (43 chars), punchy, easy to repeat.
+Final slogan: a triple-beat alliterative line — code, compete, cash out —
+naming the loop (write code, compete in bounties, cash out the USDC prize)
+and make.fun itself. Short (34 chars), punchy, easy to repeat.
 """
 import os
 
-LINE = "Build bots. Beat bots. Bank USDC. make.fun."
+LINE = "Code. Compete. Cash out. make.fun."
 
 
 def main():
