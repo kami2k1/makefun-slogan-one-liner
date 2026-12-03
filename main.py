@@ -3,9 +3,12 @@
 
 Writes the entry slogan to /output/entry.txt for the judge.
 
-Final slogan: a triple-beat alliterative line — code, compete, cash out —
-naming the loop (write code, compete in bounties, cash out the USDC prize)
-and make.fun itself. Short (34 chars), punchy, easy to repeat.
+Final slogan: a triple-beat alliterative line — build, beat, bank — naming
+the arena (bots/agents), the contest, the USDC prize, and make.fun itself.
+Short (43 chars), punchy, easy to repeat.
+
+Resubmission: line revised to "Code. Compete. Cash out. make.fun."
+(34 chars) — same triple-beat shape, shorter and punchier.
 """
 import os
 
